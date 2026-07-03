@@ -32,6 +32,12 @@ A Python library and script to securely authenticate and download offline blood 
 
 *Note on First Run (Pairing): The script will automatically scan for the monitor and save its UUID if `device_config.txt` is missing. Just tap the **M** button once to wake the device, and the script will find it and pair.*
 
+Plot your BP data in a graph with:
+```bash
+   python plot_bp.py
+```
+![graph screenshot](./graphscreenshot.png)
+
 ### Options
 To view raw hex packet transmissions and debug the protocol:
 ```bash

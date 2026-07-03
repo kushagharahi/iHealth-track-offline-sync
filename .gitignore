@@ -2,3 +2,4 @@ venv/*
 debug/*
 blood_pressure_log.csv
 __pycache__/*
+*DS_store*
