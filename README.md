@@ -24,6 +24,8 @@ A Python library and script to securely authenticate and download offline blood 
 
 ## Usage
 
+Ideally you run this script after battery replacement to set the date/time first before taking a BP recording.
+
 1. **Wake the device:** Press the **M** (Memory) button once on the blood pressure monitor to turn on the screen and activate Bluetooth.
 2. **Run the logger:**
    ```bash
@@ -32,9 +34,9 @@ A Python library and script to securely authenticate and download offline blood 
 
 *Note on First Run (Pairing): The script will automatically scan for the monitor and save its UUID if `device_config.txt` is missing. Just tap the **M** button once to wake the device, and the script will find it and pair.*
 
-Plot your BP data in a graph with:
+### Plot your BP data in a graph with:
 ```bash
-   python plot_bp.py
+python plot_bp.py
 ```
 ![graph screenshot](./graphscreenshot.png)
 
