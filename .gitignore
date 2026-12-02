@@ -3,3 +3,8 @@ debug/*
 blood_pressure_log.csv
 __pycache__/*
 *DS_store*
+ios/.build/
+ios/LocalSigning.xcconfig
+xcuserdata/
+*.xcuserstate
+research/*

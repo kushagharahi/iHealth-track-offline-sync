@@ -1,0 +1,5 @@
+// Default public build settings (override locally in gitignored LocalSigning.xcconfig)
+PRODUCT_BUNDLE_IDENTIFIER = com.example.ihealth.bptrack
+DEVELOPMENT_TEAM =
+
+#include? "LocalSigning.xcconfig"

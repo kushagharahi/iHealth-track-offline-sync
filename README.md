@@ -46,6 +46,16 @@ To view raw hex packet transmissions and debug the protocol:
 python log_to_csv.py --debug
 ```
 
+## iOS App (Apple Health Auto-Sync)
+
+A native iPhone app in [`ios/`](./ios/README.md) connects directly to the KN-550BT over Bluetooth LE in the background (`bluetooth-central`) and automatically uploads new Blood Pressure, Heart Rate, and Arrhythmia readings into Apple Health (skipping duplicates and factory-reset dates).
+
+![iOS notification](./ios/notification_screenshot.png)
+
+<img src="./ios/app_screenshot.png" width="320" alt="iOS app screenshot" />
+
+See [`ios/README.md`](./ios/README.md) for Xcode setup and automated wireless 7-day re-signing via iPhone Shortcuts.
+
 ## Notes
 
 The project is split into two layers:
